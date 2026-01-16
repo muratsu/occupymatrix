@@ -1,0 +1,183 @@
+:root {
+  --bg: #0d0d0d;
+  --fg: #e0e0e0;
+  --fg-muted: #888;
+  --accent: #8ab4f8;
+  --accent-hover: #aecbfa;
+  --border: #333;
+  --code-bg: #1a1a1a;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* Override nextra theme colors */
+.dark, [data-theme="dark"] {
+  --nextra-bg: var(--bg) !important;
+  --nextra-text: var(--fg) !important;
+}
+
+/* Main container */
+article {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--fg);
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin-bottom: 1.25rem;
+  color: var(--fg);
+}
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+/* Navigation */
+nav {
+  background: var(--bg) !important;
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 0;
+}
+
+nav a {
+  color: var(--fg-muted) !important;
+  margin-right: 1.5rem;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  color: var(--fg) !important;
+}
+
+/* Lists */
+ul, ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+  color: var(--fg);
+}
+
+/* Code */
+code {
+  background: var(--code-bg);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+pre {
+  background: var(--code-bg) !important;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin-bottom: 1.25rem;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* Blockquote */
+blockquote {
+  border-left: 3px solid var(--accent);
+  padding-left: 1rem;
+  margin: 1.5rem 0;
+  color: var(--fg-muted);
+  font-style: italic;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem 0;
+  margin-top: 3rem;
+  text-align: center;
+  color: var(--fg-muted);
+  font-size: 0.9rem;
+}
+
+/* Post list styling */
+.post-item, article ul li {
+  margin-bottom: 0.75rem;
+}
+
+.post-date {
+  color: var(--fg-muted);
+  font-size: 0.9rem;
+}
+
+/* Nextra theme overrides */
+.nextra-nav-container {
+  background: var(--bg) !important;
+}
+
+.nextra-nav-container-blur {
+  background: var(--bg) !important;
+}
+
+main {
+  background: var(--bg) !important;
+}
+
+/* Blog post meta */
+time {
+  color: var(--fg-muted);
+  font-size: 0.9rem;
+}
+
+/* Selection */
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+/* Horizontal rule */
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
